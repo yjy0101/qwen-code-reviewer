@@ -1,0 +1,32 @@
+# Gemma 4 26B Code Reviewer - Dependencies
+# PyTorch Nightly (CUDA 12.8 for RTX 50 series)
+# pip3 install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128
+
+# Core ML Libraries
+transformers>=4.40.0
+accelerate>=0.30.0
+peft>=0.11.0
+trl>=0.9.0
+bitsandbytes>=0.43.0
+datasets>=2.19.0
+
+# Unsloth (install separately)
+# pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
+
+# Evaluation
+evaluate>=0.4.0
+sacrebleu>=2.4.0
+rouge-score>=0.1.2
+
+# Deployment & Demo
+gradio>=4.30.0
+openai>=1.0.0
+
+# Utilities
+tqdm>=4.66.0
+pandas>=2.2.0
+numpy>=1.26.0
+wandb>=0.17.0
+
+# Optional: xformers for memory efficiency
+# xformers>=0.0.26

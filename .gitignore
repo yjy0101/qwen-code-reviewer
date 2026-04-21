@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+myenv/
+venv/
+env/
+
+# Unsloth compiled cache
+unsloth_compiled_cache/
+src/unsloth_compiled_cache/
+
+# Model outputs (too large for GitHub)
+outputs/
+*.gguf
+*.safetensors
+*.bin
+
+# Data (keep structure, not large files)
+data/processed/*.jsonl
+!data/processed/.gitkeep
+
+# Hugging Face cache
+hf_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training logs
+training.log
+wandb/
+
+# Environment files
+.env
